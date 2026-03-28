@@ -1,0 +1,35 @@
+{
+  "id": "long-rest-reminder",
+  "title": "Long Rest Reminder",
+  "description": "GM-only reminder if no long rest is prompted within 24 in-game hours (Rest Recovery integration).",
+  "version": "1.0.0",
+
+  "authors": [
+    {
+      "name": "EruOkami"
+    }
+  ],
+
+  "compatibility": {
+    "minimum": "13",
+    "verified": "13"
+  },
+
+  "manifest": "https://github.com/EruOkami/long-rest-reminder/releases/latest/download/module.json",
+  "download": "https://github.com/EruOkami/long-rest-reminder/releases/download/1.0.0/module.zip",
+
+  "url": "https://github.com/EruOkami/long-rest-reminder",
+
+  "scripts": [
+    "long-rest-reminder.js"
+  ],
+
+  "relationships": {
+    "requires": [
+      {
+        "id": "rest-recovery",
+        "type": "module"
+      }
+    ]
+  }
+}
